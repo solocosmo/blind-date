@@ -1,8 +1,8 @@
 {
-  "version": 2,
-  "file": "books-2.json",
-  "sha256": "76491c0a349e47670db233d1348b1455e35f1d534e57e424030fb10d3fae7435",
-  "md5": "4b8f39b34bdc1f5d0c2b99b16782c466",
-  "books": 2593,
-  "published": "2026-12-26"
+  "version": 3,
+  "file": "books-3.json",
+  "sha256": "c320aa6b5621b62e16dc1e5fd2550e38b8e72759da9a4ebabba49e9750d9b385",
+  "md5": "512cb075fd8628427c639f475190cffa",
+  "books": 2600,
+  "published": "2026-12-27"
 }

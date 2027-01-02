@@ -1,4 +1,4 @@
-/* Blind Date with a Book: help and privacy pages.
+/* Blind Date with a Book: help, privacy and terms pages.
    Colors and type are the app's own (Sources/Theme/Theme.swift, dark theme), so the
    page reads as part of the app a reader has just left. */
 :root {
@@ -40,6 +40,8 @@ a:hover { color: var(--text); }
 .pages a { color: var(--soft); text-decoration: none; font-weight: 600; font-size: 16px; padding: 6px 0; }
 .pages a:hover { color: var(--text); }
 .pages a[aria-current="page"] { color: var(--text); border-bottom: 2px solid var(--rose); }
+
+@media (max-width: 479px) { .bar { flex-wrap: wrap; } }
 
 /* Page title: the heavy italic capitals of the app's App Store pictures. */
 h1 {
